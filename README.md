@@ -1,14 +1,14 @@
 # Alperen Şahin
 
-I study mathematics and physics at Boğaziçi University. My recent work involves reviewing AI-generated code, writing reference fixes and testing changes in large repositories. That work is confidential, so the examples below come from my own projects and research.
+I study mathematics and physics at Boğaziçi University. In my day-to-day work, I review AI-generated patches in large codebases, write my own solutions and build regression tests. Here are a few problems from my personal projects and research that I can share publicly.
 
-## [QUAD Queue](https://github.com/alaryum/quad-queue) · Python and SQLite
+## [QUAD](https://github.com/alaryum/quad-runtime) · Python and SQLite
 
-A worker sends a request, then crashes before it records the result. If the next worker blindly retries, the request may run twice.
+I built QUAD to coordinate AI agents on research tasks. When a worker drops out, QUAD has to decide which work another agent can pick up and which requests may already have gone through.
 
-I separated the delivery logic from QUAD, my project for coordinating AI agents. You can reproduce the timeout on a laptop, see why the replacement worker checks for a receipt and watch the original worker's late reply get rejected.
+The [offline demo](https://github.com/alaryum/quad-runtime#try-a-restart) takes one task through a restart, a change of worker and a replay of the event log. You can run it without an API key.
 
-[Run the example](https://github.com/alaryum/quad-queue#try-the-failure-case) · [Read the queue](https://github.com/alaryum/quad-queue/blob/main/quad_queue/queue.py) · [Concurrency and recovery tests](https://github.com/alaryum/quad-queue/blob/main/tests/test_queue.py)
+[Follow a task through the code](https://github.com/alaryum/quad-runtime/blob/main/docs/architecture.md) · [Windows path bug and regression tests](https://github.com/alaryum/quad-runtime/commit/01350edb9d707539b5fe1419a4491525c349b30a) · [Standalone queue example](https://github.com/alaryum/quad-queue)
 
 ## [Multi-Head MLP-Mixer](https://github.com/alaryum/Multi-Head-MLP-Mixer) · WIAS Berlin
 
