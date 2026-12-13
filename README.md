@@ -8,7 +8,9 @@ I built QUAD to coordinate AI agents on research tasks. When a worker drops out,
 
 The [offline demo](https://github.com/alaryum/quad-runtime#try-a-restart) takes one task through a restart, a change of worker and a replay of the event log. You can run it without an API key.
 
-[Follow a task through the code](https://github.com/alaryum/quad-runtime/blob/main/docs/architecture.md) · [Windows path bug and regression tests](https://github.com/alaryum/quad-runtime/commit/01350edb9d707539b5fe1419a4491525c349b30a) · [Standalone queue example](https://github.com/alaryum/quad-queue)
+[Follow a task through the code](https://github.com/alaryum/quad-runtime/blob/main/docs/architecture.md) · [Standalone queue example](https://github.com/alaryum/quad-queue)
+
+One bug surfaced on Windows in CI. QUAD rejected a valid backup because Windows shortened the name of its parent folder. [The fix and regression tests](https://github.com/alaryum/quad-runtime/commit/a33542e172146e1b4bd1111f2b9a9e8c1f0bfb41) show how the same check now handles both reply storage and backup recovery.
 
 ## [Multi-Head MLP-Mixer](https://github.com/alaryum/Multi-Head-MLP-Mixer) · WIAS Berlin
 
